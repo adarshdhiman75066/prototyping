@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Jaysonn Buildtech Private Limited</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&amp;family=Lato:wght@300;400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries,typography"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: "#D4AF37",
+                            "gold-bright": "#F9D976",
+                            "deep-blue": "#050B18",
+                            "slate-blue": "#0A1428",
+                            "accent-blue": "#162B4D"
+                        }
+                    },
+                    fontFamily: {
+                        heading: ["Montserrat", "sans-serif"],
+                        body: ["Lato", "sans-serif"],
+                    }
+                },
+            },
+        };
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply bg-brand-deep-blue text-gray-300 font-body;
+            }
+            h1, h2, h3, h4, .heading-font {
+                @apply font-heading uppercase tracking-tighter leading-none;
+            }
+        }
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #D4AF37 0%, #F9D976 50%, #B8860B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .modular-border {
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+        .asymmetric-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 1.5rem;
+        }
+        .metallic-button {
+            @apply relative overflow-hidden transition-all duration-300;
+            background: linear-gradient(135deg, #B8860B 0%, #D4AF37 100%);
+        }
+        .metallic-button:hover {
+            filter: brightness(1.1);
+            @apply scale-105;
+        }
+    </style>
+</head>
+<body class="selection:bg-brand-gold selection:text-brand-deep-blue">
+<nav class="fixed w-full z-[100] bg-brand-deep-blue/90 backdrop-blur-xl border-b border-brand-gold/20">
+<div class="max-w-[1600px] mx-auto px-6 h-24 flex justify-between items-center">
+<div class="flex items-center space-x-4">
+<img alt="Jaysonn Buildtech Logo" class="h-10 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzZq21uAYwjyPrad8ISCbGJwxzESSn13mi7f_Dm_LO-Hf_lu9neVnQzl1XHGwKWOL-7EtA37qmvTQFcJkq1099ZZSPRtZiJMphLu4OtaEnLrz50a_-MXKwXq029m6TuCXuyr-7yLOJMYZ7Fp6esHUW4mcvEHgrLntwKkZrmCeVXYnY8-xX3qwYfDbJ4DUYoKEqI57KB9sR_62aHYCRfmg4B4OEC0sQR-C7ci_yy7l23KR2pkKRY8f5iRgTQrr8XfNlKMABM8z5tKzs"/>
+<div class="flex flex-col">
+<span class="text-2xl font-black text-white leading-none">JAYSONN</span>
+<span class="text-[10px] font-bold text-brand-gold tracking-[0.3em] uppercase">Buildtech Pvt Ltd</span>
+</div>
+</div>
+<div class="hidden lg:flex items-center space-x-12">
+<a class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-brand-gold transition-colors" href="#">Home</a>
+<a class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-brand-gold transition-colors" href="#services">Services</a>
+<a class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-brand-gold transition-colors" href="#projects">Portfolio</a>
+<a class="text-xs font-bold uppercase tracking-widest text-gray-400 hover:text-brand-gold transition-colors" href="#about">About Us</a>
+<a class="metallic-button px-8 py-3 text-brand-deep-blue text-xs font-black uppercase tracking-widest" href="#contact">Get a Quote</a>
+</div>
+</div>
+</nav>
+<header class="relative min-h-screen flex items-center pt-24 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-brand-deep-blue/80 z-10"></div>
+<img alt="Modern Skyscraper Construction" class="w-full h-full object-cover grayscale opacity-40 scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCs_rpcmiSgaOidYo7-uxH793JknCIJL13sB8uXrt27af9ETT6JAUM3B4q_qYPrATGQsYbToA_EJqsvgWkTyZzW2u5tDbz0rjsi-N4Z6oHhydVJwP16DDHWeuTwEDD7MFVSoo7fHfD9FU1oWQhSzSipK9L341FxBGVNhATIZ_vb-GjTRLFFweFc9lK-dwXSkeZgaRfnEl79H-MpNqxAw1CmzJKTqrnJZyhgXX6xATSacDOYtsDGUnSpLAhxmm5EhZbDgykqqzgtBiFa"/>
+</div>
+<div class="relative z-20 max-w-[1600px] mx-auto px-6 w-full">
+<div class="flex flex-col lg:flex-row items-end gap-12">
+<div class="lg:w-3/4">
+<span class="inline-block mb-6 text-brand-gold font-bold tracking-[.4em] text-sm uppercase">Excellence in Construction</span>
+<h1 class="text-6xl md:text-9xl font-black text-white mb-8">
+                        BUILDING DREAMS <br/> WITH <span class="text-gold-gradient">UNWAVERING</span> <br/> PRECISION
+                    </h1>
+</div>
+<div class="lg:w-1/4 pb-12">
+<p class="text-xl text-gray-400 font-light mb-12 leading-relaxed border-l-2 border-brand-gold/30 pl-8">
+                        Jaysonn Buildtech Private Limited delivers premier turnkey solutions, civil engineering mastery, and innovative interior designs.
+                    </p>
+<div class="flex flex-col gap-4">
+<a class="metallic-button py-5 text-center text-brand-deep-blue font-black uppercase tracking-widest text-sm" href="#contact">Request a Quote</a>
+<a class="border border-brand-gold/50 text-brand-gold hover:bg-brand-gold/10 py-5 text-center font-black uppercase tracking-widest text-sm transition-all" href="#projects">View Portfolio</a>
+</div>
+</div>
+</div>
+</div>
+</header>
+<section class="py-12 bg-brand-accent-blue border-y border-brand-gold/20">
+<div class="max-w-[1600px] mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="flex items-center space-x-6 group">
+<span class="material-symbols-outlined text-5xl text-brand-gold group-hover:scale-110 transition-transform">engineering</span>
+<div>
+<h3 class="text-white text-lg font-black mb-1">Expert Engineering</h3>
+<p class="text-sm text-gray-400">Certified professionals &amp; structural integrity.</p>
+</div>
+</div>
+<div class="flex items-center space-x-6 group border-l border-brand-gold/10 pl-12">
+<span class="material-symbols-outlined text-5xl text-brand-gold group-hover:scale-110 transition-transform">watch_later</span>
+<div>
+<h3 class="text-white text-lg font-black mb-1">Timely Delivery</h3>
+<p class="text-sm text-gray-400">Commitment to rigid project timelines.</p>
+</div>
+</div>
+<div class="flex items-center space-x-6 group border-l border-brand-gold/10 pl-12">
+<span class="material-symbols-outlined text-5xl text-brand-gold group-hover:scale-110 transition-transform">verified</span>
+<div>
+<h3 class="text-white text-lg font-black mb-1">Quality Assured</h3>
+<p class="text-sm text-gray-400">Premium materials &amp; safety protocols.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-32 bg-brand-deep-blue relative overflow-hidden" id="services">
+<div class="max-w-[1600px] mx-auto px-6">
+<div class="flex flex-col lg:flex-row justify-between items-baseline mb-24 gap-8">
+<h2 class="text-5xl md:text-8xl font-black text-white">OUR CORE<br/><span class="text-gold-gradient">SERVICES</span></h2>
+<p class="max-w-md text-gray-400 text-lg">Comprehensive construction and design solutions tailored to your unique requirements, from blueprint to reality.</p>
+</div>
+<div class="asymmetric-grid">
+<div class="col-span-12 md:col-span-8 bg-brand-slate-blue p-12 modular-border hover:bg-brand-accent-blue transition-colors group">
+<span class="material-symbols-outlined text-6xl text-brand-gold mb-8">foundation</span>
+<h3 class="text-4xl font-black text-white mb-6">Civil Engineering</h3>
+<p class="text-gray-400 mb-8 max-w-xl text-lg">Full-scale civil works ranging from residential foundations to commercial infrastructure development. We handle complexity with ease.</p>
+<a class="inline-flex items-center text-brand-gold font-bold tracking-widest uppercase group-hover:gap-4 transition-all" href="#">Learn More <span class="material-symbols-outlined ml-2">trending_flat</span></a>
+</div>
+<div class="col-span-12 md:col-span-4 bg-brand-slate-blue p-10 modular-border hover:bg-brand-accent-blue transition-colors">
+<span class="material-symbols-outlined text-5xl text-brand-gold mb-6">gavel</span>
+<h3 class="text-2xl font-black text-white mb-4">Construction Tenders</h3>
+<p class="text-gray-400 text-sm mb-6">Expert management and execution of government and private construction tenders with compliance.</p>
+<a class="text-brand-gold text-xs font-black uppercase tracking-widest" href="#">Explore</a>
+</div>
+<div class="col-span-12 md:col-span-4 bg-brand-slate-blue p-10 modular-border hover:bg-brand-accent-blue transition-colors">
+<span class="material-symbols-outlined text-5xl text-brand-gold mb-6">electrical_services</span>
+<h3 class="text-2xl font-black text-white mb-4">Electrical Works</h3>
+<p class="text-gray-400 text-sm mb-6">Complete electrical installations, wiring, and maintenance for industrial and residential projects.</p>
+<a class="text-brand-gold text-xs font-black uppercase tracking-widest" href="#">Explore</a>
+</div>
+<div class="col-span-12 md:col-span-4 bg-brand-slate-blue p-10 modular-border hover:bg-brand-accent-blue transition-colors">
+<span class="material-symbols-outlined text-5xl text-brand-gold mb-6">format_paint</span>
+<h3 class="text-2xl font-black text-white mb-4">Painting &amp; Finishing</h3>
+<p class="text-gray-400 text-sm mb-6">High-quality exterior and interior painting services ensuring a flawless and durable finish.</p>
+<a class="text-brand-gold text-xs font-black uppercase tracking-widest" href="#">Explore</a>
+</div>
+<div class="col-span-12 md:col-span-4 bg-brand-slate-blue p-10 modular-border hover:bg-brand-accent-blue transition-colors">
+<span class="material-symbols-outlined text-5xl text-brand-gold mb-6">chair</span>
+<h3 class="text-2xl font-black text-white mb-4">Interior Design</h3>
+<p class="text-gray-400 text-sm mb-6">Modern, functional, and aesthetic interior design solutions that transform spaces into experiences.</p>
+<a class="text-brand-gold text-xs font-black uppercase tracking-widest" href="#">Explore</a>
+</div>
+<div class="col-span-12 bg-brand-gold p-16 flex flex-col md:flex-row items-center justify-between text-brand-deep-blue">
+<div class="md:w-2/3">
+<h3 class="text-5xl font-black mb-4">TURNKEY PROJECTS</h3>
+<p class="text-xl font-bold opacity-80">End-to-end project management from concept to completion, handing you the keys to your vision.</p>
+</div>
+<span class="material-symbols-outlined text-9xl opacity-20 hidden md:block">key</span>
+</div>
+</div>
+</div>
+</section>
+<section class="py-32 bg-brand-slate-blue relative overflow-hidden">
+<div class="max-w-[1600px] mx-auto px-6">
+<div class="asymmetric-grid items-center">
+<div class="col-span-12 lg:col-span-6 relative z-10">
+<h2 class="text-6xl font-black text-white mb-12">WHY <span class="text-gold-gradient">CHOOSE</span> US?</h2>
+<p class="text-xl text-gray-400 mb-16 max-w-lg">In an industry built on trust and precision, we stand out by delivering consistent excellence.</p>
+<div class="space-y-12">
+<div class="flex gap-8 group">
+<div class="text-brand-gold text-4xl font-black opacity-30 group-hover:opacity-100 transition-opacity">01</div>
+<div>
+<h4 class="text-white text-2xl font-black mb-2">Uncompromising Quality</h4>
+<p class="text-gray-400">We use top-tier materials and adhere to international construction standards.</p>
+</div>
+</div>
+<div class="flex gap-8 group">
+<div class="text-brand-gold text-4xl font-black opacity-30 group-hover:opacity-100 transition-opacity">02</div>
+<div>
+<h4 class="text-white text-2xl font-black mb-2">Client-Centric Approach</h4>
+<p class="text-gray-400">Transparent communication and customized solutions for every client.</p>
+</div>
+</div>
+<div class="flex gap-8 group">
+<div class="text-brand-gold text-4xl font-black opacity-30 group-hover:opacity-100 transition-opacity">03</div>
+<div>
+<h4 class="text-white text-2xl font-black mb-2">Safety First</h4>
+<p class="text-gray-400">Rigorous safety protocols to protect our workforce and your property.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-6 relative mt-16 lg:mt-0">
+<div class="relative">
+<img alt="Architectural Plan Review" class="w-full grayscale border-t-8 border-l-8 border-brand-gold shadow-[30px_30px_0px_rgba(212,175,55,0.1)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrrz9ZuxCcR79xFxEFD3jEyFgL49_pq3UUdVwZiY5Ebwgos3BGRLXHgL6m0coIlU0hqoM3xpwtzNLi4rjF9VD6ego2JsXfzGoqJD7FhsZ0tsB8X2wZyXA6wyre5GJeVnk548V2EInma8i7Fgt-1dYhY-qW87C9VxXa2rpguWTq8jSWPX5AAYHDfW1igBnj7B3qnJ4-IbZ1QKHXpFgWAa3OgP5G3TUAiO5LoMCCs5j1nl0HfdyrT1yjtRFw9RJQYX6fkgS4pnztAWBO"/>
+<div class="absolute -bottom-12 -right-12 bg-brand-gold p-12 text-brand-deep-blue">
+<div class="text-7xl font-black leading-none">100+</div>
+<div class="text-sm font-black uppercase tracking-widest mt-2">Projects Completed</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-32 bg-brand-deep-blue" id="projects">
+<div class="max-w-[1600px] mx-auto px-6">
+<div class="flex justify-between items-end mb-20 border-b-2 border-brand-gold/20 pb-10">
+<h2 class="text-6xl font-black text-white">FEATURED<br/>PROJECTS</h2>
+<a class="text-brand-gold font-black uppercase tracking-widest flex items-center gap-4 group" href="#">View All Projects <span class="material-symbols-outlined group-hover:translate-x-4 transition-transform">east</span></a>
+</div>
+<div class="asymmetric-grid">
+<div class="col-span-12 lg:col-span-7 h-[600px] relative overflow-hidden group modular-border">
+<img alt="Modern Residence" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAamD5coFhQSFHmX1EhZhzre_xHzeu2fuI1F9Y9dQMRA6PP0wuvyBLYW-7qUM3Y3AS8xlwHR6uM_xa40Dp0_aG7mtwq4WHaViEY6TeEFIW-tq_c5CRBB5CANCiwcg272SCJpp9U528N7mAEYv0e-L8EBcgxkna7cXfuWf9fVXpIplXrMsvoXTeSwRwRyS5QY4U4PieOoM4dnlPOfF64YJRnxsNWS8GO5U3OzW7bacNZut7cQg0YwSceAOGdWBuGzM-jlvlTavyJjdr0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-brand-deep-blue via-transparent to-transparent opacity-90 group-hover:opacity-70 transition-opacity"></div>
+<div class="absolute bottom-12 left-12">
+<span class="text-brand-gold font-black tracking-widest uppercase text-xs mb-4 block">Residential</span>
+<h3 class="text-5xl font-black text-white">Sunrise Heights</h3>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-5 flex flex-col gap-6">
+<div class="h-[285px] relative overflow-hidden group modular-border">
+<img alt="Corporate Office" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAahG3NhOUW8YI_XT3fmMH1afuw_X_JoVkJRsjc38ZLGfN2X6eCPsKQ_Y7n0XtyXE5eJcGZDM5aV8uIRbW6dCqtVYTun1Rq1vXzaEtJ-0nBiP5sdRp-53KKMZG0bTKZeKNskT8tzxBsUAr8gzCMCPpDxzSAekfBhiMcAHlEHf4bzKy39MXN7Eu8ZW-aoUcrvNnU0lw4VCl7QNHHOAk1sQDqbB63fIR-R7DsiApbrKuSwiApPhCkiPLKvnvjzJXBtbvVVcrgBj1ZjyOj"/>
+<div class="absolute inset-0 bg-brand-deep-blue/40"></div>
+<div class="absolute inset-0 p-8 flex flex-col justify-end translate-y-8 group-hover:translate-y-0 transition-transform">
+<span class="text-brand-gold font-black tracking-widest uppercase text-[10px] mb-2">Commercial</span>
+<h3 class="text-2xl font-black text-white">TechHub Interior</h3>
+</div>
+</div>
+<div class="h-[285px] relative overflow-hidden group modular-border">
+<img alt="Industrial Construction" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt_m_b4AbbPmnq_CbysqgMvouGEIMHxmyXsGZ7jvKGK9tdDON6b_fomHPfgHjT7aTPZIJwIWdz3WNfRUHFFl6bbiEiZXotVXtcOgl72ZQbcRWkpo1tUqvpI2ZpxdMr1kOALke2x6yAGx6Ng0Jt_uEAPmhQEn6sob5_-0Cls5lFSyla7ckw-W5n2uYum2R8w1ea2QVPeXzNtNSWPPS7WDMc1mopxlR9UKaYhji6S9v5pWgp6vAsauFZUlDOTLqQo-cwOGamvIzelnNn"/>
+<div class="absolute inset-0 bg-brand-deep-blue/40"></div>
+<div class="absolute inset-0 p-8 flex flex-col justify-end translate-y-8 group-hover:translate-y-0 transition-transform">
+<span class="text-brand-gold font-black tracking-widest uppercase text-[10px] mb-2">Industrial</span>
+<h3 class="text-2xl font-black text-white">Apex Logistics Warehouse</h3>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-40 bg-brand-accent-blue border-y-8 border-brand-gold" id="contact">
+<div class="max-w-[1600px] mx-auto px-6 text-center">
+<h2 class="text-7xl md:text-9xl font-black text-white mb-12">READY TO <br/><span class="text-gold-gradient">BUILD?</span></h2>
+<p class="text-2xl text-gray-300 mb-16 max-w-3xl mx-auto font-light leading-relaxed">Contact us today for a consultation. Whether it's a renovation or a ground-up construction, our team is ready to help.</p>
+<div class="flex flex-col md:flex-row justify-center gap-8">
+<button class="metallic-button px-16 py-6 text-brand-deep-blue text-xl font-black uppercase tracking-widest shadow-2xl">Get a Free Quote</button>
+<button class="border-2 border-white text-white hover:bg-white hover:text-brand-deep-blue px-16 py-6 text-xl font-black uppercase tracking-widest transition-all">Contact Sales</button>
+</div>
+</div>
+</section>
+<footer class="bg-brand-deep-blue pt-32 pb-16">
+<div class="max-w-[1600px] mx-auto px-6">
+<div class="asymmetric-grid mb-24">
+<div class="col-span-12 lg:col-span-4">
+<div class="flex items-center space-x-4 mb-10">
+<img alt="Jaysonn Logo Small" class="h-10 w-auto brightness-0 invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgeJWtLltSCv37dc9XXYqC42SM1yOxCq2LDfRocofDHIsz_MP9-9nC1If2jJFUPfApQb7xjtvhWPLnSs_Igv4jklpGU9qRW8K_a7N9wnsl34lnY1JLKpVBumVxMjHUFI0sH60JFcpNoqmfI8YwzVkhg0s4M48Aqlbl7OoqM5eGTi4sxc0OLncGS0Tz0G2782sDVnsomyAkYolsDySWy7eLCEXcDsafq5duTBdfKFgTGCNN2sc52iq7UxXbMZum7nZIE3SgIEI0_JIn"/>
+<span class="text-2xl font-black text-white uppercase">JAYSONN</span>
+</div>
+<p class="text-gray-400 mb-10 max-w-sm leading-loose">
+                        Jaysonn Buildtech Private Limited represents the pinnacle of construction quality and engineering precision. Your trusted partner for building a better tomorrow.
+                    </p>
+<div class="flex space-x-6">
+<a class="text-brand-gold hover:text-white text-2xl" href="#"><i class="fab fa-linkedin"></i></a>
+<a class="text-brand-gold hover:text-white text-2xl" href="#"><i class="fab fa-facebook"></i></a>
+<a class="text-brand-gold hover:text-white text-2xl" href="#"><i class="fab fa-instagram"></i></a>
+</div>
+</div>
+<div class="col-span-6 lg:col-span-2">
+<h4 class="text-white text-xs font-black uppercase tracking-[0.3em] mb-10">Quick Links</h4>
+<ul class="space-y-6 text-sm font-bold uppercase tracking-widest text-gray-500">
+<li><a class="hover:text-brand-gold" href="#">Home</a></li>
+<li><a class="hover:text-brand-gold" href="#about">About Us</a></li>
+<li><a class="hover:text-brand-gold" href="#services">Services</a></li>
+<li><a class="hover:text-brand-gold" href="#projects">Portfolio</a></li>
+<li><a class="hover:text-brand-gold" href="#">Careers</a></li>
+</ul>
+</div>
+<div class="col-span-6 lg:col-span-2">
+<h4 class="text-white text-xs font-black uppercase tracking-[0.3em] mb-10">Services</h4>
+<ul class="space-y-6 text-sm font-bold uppercase tracking-widest text-gray-500">
+<li><a class="hover:text-brand-gold" href="#">Civil Engineering</a></li>
+<li><a class="hover:text-brand-gold" href="#">Turnkey Projects</a></li>
+<li><a class="hover:text-brand-gold" href="#">Interior Design</a></li>
+<li><a class="hover:text-brand-gold" href="#">Electrical Works</a></li>
+<li><a class="hover:text-brand-gold" href="#">Painting Services</a></li>
+</ul>
+</div>
+<div class="col-span-12 lg:col-span-4">
+<h4 class="text-white text-xs font-black uppercase tracking-[0.3em] mb-10">Contact</h4>
+<div class="space-y-8">
+<div class="flex items-start group">
+<span class="material-symbols-outlined text-brand-gold mr-6">location_on</span>
+<span class="text-gray-400 font-bold uppercase tracking-widest text-sm">123 Construction Ave, Business Park,<br/>Mumbai, Maharashtra 400001</span>
+</div>
+<div class="flex items-center group">
+<span class="material-symbols-outlined text-brand-gold mr-6">phone</span>
+<span class="text-gray-400 font-bold uppercase tracking-widest text-sm">+91 98765 43210</span>
+</div>
+<div class="flex items-center group">
+<span class="material-symbols-outlined text-brand-gold mr-6">email</span>
+<span class="text-gray-400 font-bold uppercase tracking-widest text-sm underline underline-offset-4 decoration-brand-gold/30">info@jaysonnbuildtech.com</span>
+</div>
+</div>
+</div>
+</div>
+<div class="border-t border-brand-gold/20 pt-16 flex flex-col md:flex-row justify-between items-center text-[10px] font-black uppercase tracking-[0.2em] text-gray-600">
+<p>© 2023 JAYSONN BUILDTECH PRIVATE LIMITED. ALL RIGHTS RESERVED.</p>
+<div class="flex space-x-12 mt-8 md:mt-0">
+<a class="hover:text-brand-gold" href="#">Privacy Policy</a>
+<a class="hover:text-brand-gold" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+
+</body></html>

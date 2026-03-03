@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Jaysonn Buildtech Private Limited - Industrial Solutions</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&amp;family=Rajdhani:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#D4AF37", 
+              "primary-dark": "#B8860B",
+              secondary: "#0F2C59",
+              "charcoal": "#1C1C1E",
+              "charcoal-light": "#2C2C2E",
+              "charcoal-dark": "#0D0D0D",
+              "blueprint-blue": "#0A2540",
+            },
+            fontFamily: {
+              display: ["Cinzel", "serif"],
+              sans: ["Rajdhani", "sans-serif"],
+            },
+            backgroundImage: {
+              'blueprint': "linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px)",
+            }
+          },
+        },
+      };
+    </script>
+<style>
+        .blueprint-grid {
+            background-color: #0F172A;
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+        }
+        .gold-glow {
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+        }
+        .tech-border {
+            position: relative;
+        }
+        .tech-border::before, .tech-border::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            border: 2px solid #D4AF37;
+            transition: all 0.3s ease;
+        }
+        .tech-border::before {
+            top: -2px;
+            left: -2px;
+            border-right: none;
+            border-bottom: none;
+        }
+        .tech-border::after {
+            bottom: -2px;
+            right: -2px;
+            border-left: none;
+            border-top: none;
+        }
+        .tech-border:hover::before, .tech-border:hover::after {
+            width: 100%;
+            height: 100%;
+        }::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1C1C1E;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D4AF37;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-charcoal-dark text-gray-200 font-sans antialiased selection:bg-primary selection:text-black">
+<nav class="fixed w-full z-50 bg-charcoal/95 backdrop-blur-md border-b border-white/10">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-24">
+<div class="flex items-center space-x-4">
+<img alt="Jaysonn Buildtech Logo" class="h-14 w-auto object-contain brightness-0 invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzZq21uAYwjyPrad8ISCbGJwxzESSn13mi7f_Dm_LO-Hf_lu9neVnQzl1XHGwKWOL-7EtA37qmvTQFcJkq1099ZZSPRtZiJMphLu4OtaEnLrz50a_-MXKwXq029m6TuCXuyr-7yLOJMYZ7Fp6esHUW4mcvEHgrLntwKkZrmCeVXYnY8-xX3qwYfDbJ4DUYoKEqI57KB9sR_62aHYCRfmg4B4OEC0sQR-C7ci_yy7l23KR2pkKRY8f5iRgTQrr8XfNlKMABM8z5tKzs"/>
+<div class="hidden md:flex flex-col border-l border-white/20 pl-4">
+<span class="font-display font-bold text-xl text-white tracking-widest">JAYSONN</span>
+<span class="text-[0.7rem] font-medium tracking-[0.3em] text-primary uppercase">Industrial Engineering</span>
+</div>
+</div>
+<div class="hidden lg:flex items-center space-x-8">
+<a class="text-sm font-semibold uppercase tracking-wider text-gray-400 hover:text-primary transition-colors duration-300" href="#">Home</a>
+<a class="text-sm font-semibold uppercase tracking-wider text-gray-400 hover:text-primary transition-colors duration-300" href="#process">Process</a>
+<a class="text-sm font-semibold uppercase tracking-wider text-gray-400 hover:text-primary transition-colors duration-300" href="#services">Capabilities</a>
+<a class="text-sm font-semibold uppercase tracking-wider text-gray-400 hover:text-primary transition-colors duration-300" href="#projects">Projects</a>
+<a class="px-6 py-2 bg-transparent border border-primary text-primary hover:bg-primary hover:text-black font-bold uppercase text-xs tracking-widest transition-all duration-300" href="#contact">
+                    Client Login
+                </a>
+</div>
+<div class="lg:hidden flex items-center">
+<button class="text-white hover:text-primary p-2">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<header class="relative h-screen min-h-[700px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-charcoal-dark/70 z-10"></div>
+<img alt="Industrial Construction Site" class="w-full h-full object-cover grayscale opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCs_rpcmiSgaOidYo7-uxH793JknCIJL13sB8uXrt27af9ETT6JAUM3B4q_qYPrATGQsYbToA_EJqsvgWkTyZzW2u5tDbz0rjsi-N4Z6oHhydVJwP16DDHWeuTwEDD7MFVSoo7fHfD9FU1oWQhSzSipK9L341FxBGVNhATIZ_vb-GjTRLFFweFc9lK-dwXSkeZgaRfnEl79H-MpNqxAw1CmzJKTqrnJZyhgXX6xATSacDOYtsDGUnSpLAhxmm5EhZbDgykqqzgtBiFa"/>
+<div class="absolute inset-0 bg-blueprint z-20 opacity-20 pointer-events-none"></div>
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-primary/5 to-transparent z-20 opacity-30 animate-pulse pointer-events-none"></div>
+</div>
+<div class="relative z-30 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div>
+<div class="flex items-center space-x-2 mb-6">
+<span class="h-px w-8 bg-primary"></span>
+<span class="text-primary font-bold tracking-[0.2em] uppercase text-sm">ISO 9001:2015 Certified</span>
+</div>
+<h1 class="font-sans font-bold text-5xl md:text-7xl text-white mb-6 leading-none tracking-tight">
+                    ENGINEERING <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-[#F2C94C]">THE FUTURE</span>
+</h1>
+<p class="text-xl text-gray-400 mb-10 max-w-lg font-light border-l-4 border-primary pl-6 py-2">
+                    Turnkey industrial solutions. Advanced civil engineering. Electrical infrastructure. Safety first.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="group relative px-8 py-4 bg-primary text-black font-bold uppercase tracking-wider overflow-hidden" href="#contact">
+<span class="relative z-10 flex items-center gap-2">Start Project <span class="material-symbols-outlined text-lg group-hover:translate-x-1 transition-transform">arrow_forward</span></span>
+<div class="absolute inset-0 bg-white/20 transform -skew-x-12 -translate-x-full group-hover:translate-x-0 transition-transform duration-500"></div>
+</a>
+<a class="px-8 py-4 border border-white/30 hover:border-primary text-white hover:text-primary font-bold uppercase tracking-wider transition-colors flex items-center gap-2" href="#projects">
+<span class="material-symbols-outlined">grid_view</span> View Blueprint
+                    </a>
+</div>
+</div>
+<div class="hidden lg:block relative">
+<div class="absolute -inset-4 border border-primary/20 rounded-sm"></div>
+<div class="absolute -inset-1 border border-primary/10 rounded-sm rotate-1"></div>
+<div class="bg-charcoal/80 backdrop-blur-md p-8 border border-white/10 relative">
+<div class="flex justify-between items-start mb-8 border-b border-white/10 pb-4">
+<div>
+<p class="text-xs text-gray-500 uppercase tracking-widest">Current Status</p>
+<p class="text-primary font-bold text-lg">OPERATIONAL</p>
+</div>
+<span class="animate-pulse h-3 w-3 bg-green-500 rounded-full shadow-[0_0_10px_rgba(34,197,94,0.5)]"></span>
+</div>
+<div class="grid grid-cols-2 gap-6">
+<div>
+<p class="text-4xl font-bold text-white font-sans">98<span class="text-primary text-2xl">%</span></p>
+<p class="text-xs text-gray-400 uppercase mt-1">Safety Compliance</p>
+</div>
+<div>
+<p class="text-4xl font-bold text-white font-sans">240<span class="text-primary text-2xl">+</span></p>
+<p class="text-xs text-gray-400 uppercase mt-1">Active Sites</p>
+</div>
+<div>
+<p class="text-4xl font-bold text-white font-sans">15<span class="text-primary text-2xl">Y</span></p>
+<p class="text-xs text-gray-400 uppercase mt-1">Industry Experience</p>
+</div>
+<div>
+<p class="text-4xl font-bold text-white font-sans">0<span class="text-primary text-2xl"></span></p>
+<p class="text-xs text-gray-400 uppercase mt-1">LTI Incidents</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2 z-30">
+<span class="text-[10px] uppercase tracking-[0.3em] text-primary">Scroll</span>
+<div class="w-[1px] h-12 bg-gradient-to-b from-primary to-transparent"></div>
+</div>
+</header>
+<div class="bg-primary text-charcoal-dark relative z-40">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-2 md:grid-cols-4 divide-x divide-charcoal-dark/20 border-b border-charcoal-dark/20 md:border-b-0">
+<div class="p-6 flex items-center justify-center gap-3 hover:bg-white/10 transition-colors cursor-default">
+<span class="material-symbols-outlined text-3xl">architecture</span>
+<span class="font-bold uppercase tracking-tight text-sm">Civil Engineering</span>
+</div>
+<div class="p-6 flex items-center justify-center gap-3 hover:bg-white/10 transition-colors cursor-default">
+<span class="material-symbols-outlined text-3xl">electric_bolt</span>
+<span class="font-bold uppercase tracking-tight text-sm">Electrical Grids</span>
+</div>
+<div class="p-6 flex items-center justify-center gap-3 hover:bg-white/10 transition-colors cursor-default">
+<span class="material-symbols-outlined text-3xl">factory</span>
+<span class="font-bold uppercase tracking-tight text-sm">Industrial Plants</span>
+</div>
+<div class="p-6 flex items-center justify-center gap-3 hover:bg-white/10 transition-colors cursor-default">
+<span class="material-symbols-outlined text-3xl">engineering</span>
+<span class="font-bold uppercase tracking-tight text-sm">Project Mgmt</span>
+</div>
+</div>
+</div>
+</div>
+<section class="py-24 bg-charcoal relative overflow-hidden" id="process">
+<div class="absolute inset-0 blueprint-grid opacity-20"></div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="mb-16">
+<h2 class="text-primary font-bold tracking-[0.2em] uppercase text-sm mb-2">Our Methodology</h2>
+<h3 class="text-4xl md:text-5xl font-bold text-white uppercase font-sans">Execution Roadmap</h3>
+</div>
+<div class="relative">
+<div class="hidden md:block absolute top-1/2 left-0 w-full h-[2px] bg-charcoal-light -translate-y-1/2 z-0"></div>
+<div class="hidden md:block absolute top-1/2 left-0 w-0 h-[2px] bg-primary -translate-y-1/2 z-0 transition-all duration-1000" style="width: 75%"></div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative z-10">
+<div class="group">
+<div class="bg-charcoal-dark border border-gray-800 p-8 hover:border-primary transition-all duration-300 h-full relative">
+<div class="absolute -top-3 -right-3 text-6xl font-bold text-gray-800 opacity-30 group-hover:text-primary group-hover:opacity-10 font-sans">01</div>
+<div class="w-12 h-12 bg-primary flex items-center justify-center mb-6 text-charcoal-dark font-bold shadow-[0_0_15px_rgba(212,175,55,0.4)]">
+<span class="material-symbols-outlined">design_services</span>
+</div>
+<h4 class="text-xl font-bold text-white mb-2 uppercase">Plan &amp; Design</h4>
+<p class="text-gray-400 text-sm leading-relaxed">Feasibility studies, blueprint creation, and structural analysis using CAD/BIM technologies.</p>
+</div>
+</div>
+<div class="group">
+<div class="bg-charcoal-dark border border-gray-800 p-8 hover:border-primary transition-all duration-300 h-full relative">
+<div class="absolute -top-3 -right-3 text-6xl font-bold text-gray-800 opacity-30 group-hover:text-primary group-hover:opacity-10 font-sans">02</div>
+<div class="w-12 h-12 bg-charcoal border border-primary flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-charcoal-dark transition-colors">
+<span class="material-symbols-outlined">construction</span>
+</div>
+<h4 class="text-xl font-bold text-white mb-2 uppercase">Construction</h4>
+<p class="text-gray-400 text-sm leading-relaxed">Deployment of heavy machinery and skilled workforce for rapid, safe infrastructure development.</p>
+</div>
+</div>
+<div class="group">
+<div class="bg-charcoal-dark border border-gray-800 p-8 hover:border-primary transition-all duration-300 h-full relative">
+<div class="absolute -top-3 -right-3 text-6xl font-bold text-gray-800 opacity-30 group-hover:text-primary group-hover:opacity-10 font-sans">03</div>
+<div class="w-12 h-12 bg-charcoal border border-primary flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-charcoal-dark transition-colors">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+<h4 class="text-xl font-bold text-white mb-2 uppercase">Electrification</h4>
+<p class="text-gray-400 text-sm leading-relaxed">Integration of high-voltage systems, panels, and smart monitoring grids.</p>
+</div>
+</div>
+<div class="group">
+<div class="bg-charcoal-dark border border-gray-800 p-8 hover:border-primary transition-all duration-300 h-full relative">
+<div class="absolute -top-3 -right-3 text-6xl font-bold text-gray-800 opacity-30 group-hover:text-primary group-hover:opacity-10 font-sans">04</div>
+<div class="w-12 h-12 bg-charcoal border border-primary flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-charcoal-dark transition-colors">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+<h4 class="text-xl font-bold text-white mb-2 uppercase">Manage &amp; Certify</h4>
+<p class="text-gray-400 text-sm leading-relaxed">Quality audits, safety certifications, and handover with lifetime support contracts.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-charcoal-dark border-y border-white/5">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="absolute top-0 right-0 -mr-4 -mt-4 w-24 h-24 bg-primary/20 rounded-full blur-2xl"></div>
+<div class="tech-border p-2 inline-block w-full">
+<img alt="Engineering Blueprint Review" class="w-full h-auto grayscale hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrrz9ZuxCcR79xFxEFD3jEyFgL49_pq3UUdVwZiY5Ebwgos3BGRLXHgL6m0coIlU0hqoM3xpwtzNLi4rjF9VD6ego2JsXfzGoqJD7FhsZ0tsB8X2wZyXA6wyre5GJeVnk548V2EInma8i7Fgt-1dYhY-qW87C9VxXa2rpguWTq8jSWPX5AAYHDfW1igBnj7B3qnJ4-IbZ1QKHXpFgWAa3OgP5G3TUAiO5LoMCCs5j1nl0HfdyrT1yjtRFw9RJQYX6fkgS4pnztAWBO"/>
+</div>
+<div class="absolute bottom-6 right-6 bg-primary p-6 shadow-xl max-w-xs hidden md:block">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-4xl text-black">security</span>
+<div>
+<p class="font-bold text-black text-lg uppercase">Zero Accident Policy</p>
+<p class="text-black/80 text-xs">Strict adherence to OHSAS 18001</p>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h2 class="text-primary font-bold tracking-[0.2em] uppercase text-sm mb-4">Industrial Standards</h2>
+<h3 class="text-3xl md:text-5xl font-bold text-white mb-6 uppercase font-sans">Precision Engineering.<br/>Certified Safety.</h3>
+<p class="text-gray-400 text-lg mb-8 leading-relaxed font-light">
+                    At Jaysonn Buildtech, we don't just build structures; we engineer environments optimized for industrial performance. Our approach is grounded in technical rigor and compliance.
+                </p>
+<div class="grid grid-cols-2 gap-y-6 gap-x-4">
+<div class="flex items-start">
+<span class="material-symbols-outlined text-primary mr-3 mt-1">check_circle</span>
+<div>
+<h4 class="text-white font-bold uppercase text-sm">ISO 9001:2015</h4>
+<p class="text-gray-500 text-xs">Quality Management</p>
+</div>
+</div>
+<div class="flex items-start">
+<span class="material-symbols-outlined text-primary mr-3 mt-1">check_circle</span>
+<div>
+<h4 class="text-white font-bold uppercase text-sm">ISO 14001:2015</h4>
+<p class="text-gray-500 text-xs">Environmental Mgmt</p>
+</div>
+</div>
+<div class="flex items-start">
+<span class="material-symbols-outlined text-primary mr-3 mt-1">check_circle</span>
+<div>
+<h4 class="text-white font-bold uppercase text-sm">Govt Approved</h4>
+<p class="text-gray-500 text-xs">Class A Contractor</p>
+</div>
+</div>
+<div class="flex items-start">
+<span class="material-symbols-outlined text-primary mr-3 mt-1">check_circle</span>
+<div>
+<h4 class="text-white font-bold uppercase text-sm">Green Building</h4>
+<p class="text-gray-500 text-xs">LEED Compliance</p>
+</div>
+</div>
+</div>
+<div class="mt-10">
+<a class="text-primary hover:text-white font-bold uppercase text-sm tracking-widest inline-flex items-center gap-2 border-b border-primary pb-1 hover:border-white transition-all" href="#about">
+                        Read Company Profile <span class="material-symbols-outlined text-lg">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-charcoal relative" id="services">
+<div class="absolute right-0 top-0 h-full w-1/3 bg-white/5 skew-x-12 transform origin-top pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div>
+<h2 class="text-primary font-bold tracking-[0.2em] uppercase text-sm mb-2">Technical Capabilities</h2>
+<h3 class="text-4xl font-bold text-white uppercase font-sans">Core Competencies</h3>
+</div>
+<a class="px-6 py-3 border border-gray-600 text-gray-300 hover:border-primary hover:text-primary transition-all text-sm font-bold uppercase tracking-wider" href="#">
+                Download Brochure
+            </a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="bg-charcoal-dark p-8 border border-white/5 hover:border-primary/50 group transition-all duration-300">
+<span class="material-symbols-outlined text-5xl text-gray-600 group-hover:text-primary mb-6 transition-colors">foundation</span>
+<h4 class="text-xl font-bold text-white mb-3 uppercase group-hover:translate-x-1 transition-transform">Civil Engineering</h4>
+<p class="text-gray-400 text-sm mb-6 border-l-2 border-transparent group-hover:border-primary pl-0 group-hover:pl-3 transition-all">Foundations, structural reinforcement, and large-scale concrete works for industrial complexes.</p>
+<ul class="text-xs text-gray-500 space-y-2 mb-6">
+<li class="flex items-center gap-2"><div class="w-1 h-1 bg-primary"></div> Structural Analysis</li>
+<li class="flex items-center gap-2"><div class="w-1 h-1 bg-primary"></div> Concrete Technology</li>
+</ul>
+<a class="inline-block text-primary text-sm font-bold uppercase tracking-wider group-hover:text-white transition-colors" href="#">Details →</a>
+</div>
+<div class="bg-charcoal-dark p-8 border border-white/5 hover:border-primary/50 group transition-all duration-300">
+<span class="material-symbols-outlined text-5xl text-gray-600 group-hover:text-primary mb-6 transition-colors">gavel</span>
+<h4 class="text-xl font-bold text-white mb-3 uppercase group-hover:translate-x-1 transition-transform">Government Tenders</h4>
+<p class="text-gray-400 text-sm mb-6 border-l-2 border-transparent group-hover:border-primary pl-0 group-hover:pl-3 transition-all">End-to-end management of public sector infrastructure projects with full regulatory compliance.</p>
+<ul class="text-xs text-gray-500 space-y-2 mb-6">
+<li class="flex items-center gap-2"><div class="w-1 h-1 bg-primary"></div> Documentation</li>
+<li class="flex items-center gap-2"><div class="w-1 h-1 bg-primary"></div> Compliance Audits</li>
+</ul>
+<a class="inline-block text-primary text-sm font-bold uppercase tracking-wider group-hover:text-white transition-colors" href="#">Details →</a>
+</div>
+<div class="bg-charcoal-dark p-8 border border-white/5 hover:border-primary/50 group transition-all duration-300">
+<span class="material-symbols-outlined text-5xl text-gray-600 group-hover:text-primary mb-6 transition-colors">electrical_services</span>
+<h4 class="text-xl font-bold text-white mb-3 uppercase group-hover:translate-x-1 transition-transform">Electrical Works</h4>
+<p class="text-gray-400 text-sm mb-6 border-l-2 border-transparent group-hover:border-primary pl-0 group-hover:pl-3 transition-all">HT/LT installations, sub-station commissioning, and industrial automation wiring.</p>
+<ul class="text-xs text-gray-500 space-y-2 mb-6">
+<li class="flex items-center gap-2"><div class="w-1 h-1 bg-primary"></div> Load Management</li>
+<li class="flex items-center gap-2"><div class="w-1 h-1 bg-primary"></div> Panel Installation</li>
+</ul>
+<a class="inline-block text-primary text-sm font-bold uppercase tracking-wider group-hover:text-white transition-colors" href="#">Details →</a>
+</div>
+<div class="bg-charcoal-dark p-8 border border-white/5 hover:border-primary/50 group transition-all duration-300">
+<span class="material-symbols-outlined text-5xl text-gray-600 group-hover:text-primary mb-6 transition-colors">format_paint</span>
+<h4 class="text-xl font-bold text-white mb-3 uppercase group-hover:translate-x-1 transition-transform">Industrial Finishing</h4>
+<p class="text-gray-400 text-sm mb-6 border-l-2 border-transparent group-hover:border-primary pl-0 group-hover:pl-3 transition-all">Protective coatings, epoxy flooring, and weather-resistant painting solutions.</p>
+<ul class="text-xs text-gray-500 space-y-2 mb-6">
+<li class="flex items-center gap-2"><div class="w-1 h-1 bg-primary"></div> Epoxy Flooring</li>
+<li class="flex items-center gap-2"><div class="w-1 h-1 bg-primary"></div> Anti-corrosion</li>
+</ul>
+<a class="inline-block text-primary text-sm font-bold uppercase tracking-wider group-hover:text-white transition-colors" href="#">Details →</a>
+</div>
+<div class="bg-charcoal-dark p-8 border border-white/5 hover:border-primary/50 group transition-all duration-300">
+<span class="material-symbols-outlined text-5xl text-gray-600 group-hover:text-primary mb-6 transition-colors">chair</span>
+<h4 class="text-xl font-bold text-white mb-3 uppercase group-hover:translate-x-1 transition-transform">Corporate Interior</h4>
+<p class="text-gray-400 text-sm mb-6 border-l-2 border-transparent group-hover:border-primary pl-0 group-hover:pl-3 transition-all">Functional workspace design optimizing for workflow efficiency and brand aesthetics.</p>
+<ul class="text-xs text-gray-500 space-y-2 mb-6">
+<li class="flex items-center gap-2"><div class="w-1 h-1 bg-primary"></div> Space Planning</li>
+<li class="flex items-center gap-2"><div class="w-1 h-1 bg-primary"></div> Ergonomics</li>
+</ul>
+<a class="inline-block text-primary text-sm font-bold uppercase tracking-wider group-hover:text-white transition-colors" href="#">Details →</a>
+</div>
+<div class="bg-charcoal-dark p-8 border border-white/5 hover:border-primary/50 group transition-all duration-300">
+<span class="material-symbols-outlined text-5xl text-gray-600 group-hover:text-primary mb-6 transition-colors">key</span>
+<h4 class="text-xl font-bold text-white mb-3 uppercase group-hover:translate-x-1 transition-transform">Turnkey Solutions</h4>
+<p class="text-gray-400 text-sm mb-6 border-l-2 border-transparent group-hover:border-primary pl-0 group-hover:pl-3 transition-all">Single-point responsibility from concept to keys, minimizing risk and ensuring timelines.</p>
+<ul class="text-xs text-gray-500 space-y-2 mb-6">
+<li class="flex items-center gap-2"><div class="w-1 h-1 bg-primary"></div> Vendor Management</li>
+<li class="flex items-center gap-2"><div class="w-1 h-1 bg-primary"></div> Cost Control</li>
+</ul>
+<a class="inline-block text-primary text-sm font-bold uppercase tracking-wider group-hover:text-white transition-colors" href="#">Details →</a>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-charcoal-dark" id="projects">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-primary font-bold tracking-[0.2em] uppercase text-sm mb-3">Portfolio</h2>
+<h3 class="text-4xl font-bold text-white uppercase font-sans">Featured Deployments</h3>
+<div class="h-1 w-24 bg-primary mx-auto mt-6"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0">
+<div class="group relative aspect-[4/3] overflow-hidden">
+<img alt="Modern Residence" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAamD5coFhQSFHmX1EhZhzre_xHzeu2fuI1F9Y9dQMRA6PP0wuvyBLYW-7qUM3Y3AS8xlwHR6uM_xa40Dp0_aG7mtwq4WHaViEY6TeEFIW-tq_c5CRBB5CANCiwcg272SCJpp9U528N7mAEYv0e-L8EBcgxkna7cXfuWf9fVXpIplXrMsvoXTeSwRwRyS5QY4U4PieOoM4dnlPOfF64YJRnxsNWS8GO5U3OzW7bacNZut7cQg0YwSceAOGdWBuGzM-jlvlTavyJjdr0"/>
+<div class="absolute inset-0 bg-black/60 group-hover:bg-black/30 transition-all duration-300"></div>
+<div class="absolute inset-0 p-8 flex flex-col justify-end">
+<div class="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+<span class="text-primary text-xs font-bold uppercase tracking-widest mb-2 block">Residential Complex</span>
+<h3 class="text-white text-2xl font-bold uppercase mb-2">Sunrise Heights</h3>
+<p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">Full turnkey construction • 18 Months</p>
+</div>
+</div>
+</div>
+<div class="group relative aspect-[4/3] overflow-hidden">
+<img alt="Corporate Office" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAahG3NhOUW8YI_XT3fmMH1afuw_X_JoVkJRsjc38ZLGfN2X6eCPsKQ_Y7n0XtyXE5eJcGZDM5aV8uIRbW6dCqtVYTun1Rq1vXzaEtJ-0nBiP5sdRp-53KKMZG0bTKZeKNskT8tzxBsUAr8gzCMCPpDxzSAekfBhiMcAHlEHf4bzKy39MXN7Eu8ZW-aoUcrvNnU0lw4VCl7QNHHOAk1sQDqbB63fIR-R7DsiApbrKuSwiApPhCkiPLKvnvjzJXBtbvVVcrgBj1ZjyOj"/>
+<div class="absolute inset-0 bg-black/60 group-hover:bg-black/30 transition-all duration-300"></div>
+<div class="absolute inset-0 p-8 flex flex-col justify-end">
+<div class="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+<span class="text-primary text-xs font-bold uppercase tracking-widest mb-2 block">Commercial Interior</span>
+<h3 class="text-white text-2xl font-bold uppercase mb-2">TechHub HQ</h3>
+<p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">Interior Fit-out • 25,000 Sq Ft</p>
+</div>
+</div>
+</div>
+<div class="group relative aspect-[4/3] overflow-hidden">
+<img alt="Industrial Construction" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt_m_b4AbbPmnq_CbysqgMvouGEIMHxmyXsGZ7jvKGK9tdDON6b_fomHPfgHjT7aTPZIJwIWdz3WNfRUHFFl6bbiEiZXotVXtcOgl72ZQbcRWkpo1tUqvpI2ZpxdMr1kOALke2x6yAGx6Ng0Jt_uEAPmhQEn6sob5_-0Cls5lFSyla7ckw-W5n2uYum2R8w1ea2QVPeXzNtNSWPPS7WDMc1mopxlR9UKaYhji6S9v5pWgp6vAsauFZUlDOTLqQo-cwOGamvIzelnNn"/>
+<div class="absolute inset-0 bg-black/60 group-hover:bg-black/30 transition-all duration-300"></div>
+<div class="absolute inset-0 p-8 flex flex-col justify-end">
+<div class="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+<span class="text-primary text-xs font-bold uppercase tracking-widest mb-2 block">Industrial Logistics</span>
+<h3 class="text-white text-2xl font-bold uppercase mb-2">Apex Warehouse</h3>
+<p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">Steel Structure • PEB Design</p>
+</div>
+</div>
+</div>
+</div>
+<div class="text-center mt-12">
+<a class="inline-flex items-center gap-2 border border-white/20 px-8 py-3 text-sm font-bold uppercase tracking-wider text-white hover:bg-primary hover:text-black hover:border-primary transition-all" href="#">
+                View Full Portfolio <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<section class="py-24 bg-charcoal relative" id="contact">
+<div class="absolute inset-0 bg-blueprint opacity-10 pointer-events-none"></div>
+<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="bg-charcoal-light border border-white/10 p-1 md:p-12 shadow-2xl">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div>
+<h2 class="text-3xl font-bold text-white uppercase mb-2">Start a Project</h2>
+<p class="text-gray-400 text-sm mb-8">Fill the specifications below for a technical consultation.</p>
+<form class="space-y-6">
+<div>
+<label class="block text-xs uppercase tracking-widest text-gray-500 mb-2">Company Name</label>
+<input class="w-full bg-charcoal-dark border border-gray-700 text-white px-4 py-3 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" placeholder="Enter company name" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-xs uppercase tracking-widest text-gray-500 mb-2">Contact Person</label>
+<input class="w-full bg-charcoal-dark border border-gray-700 text-white px-4 py-3 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" placeholder="Full Name" type="text"/>
+</div>
+<div>
+<label class="block text-xs uppercase tracking-widest text-gray-500 mb-2">Email</label>
+<input class="w-full bg-charcoal-dark border border-gray-700 text-white px-4 py-3 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" placeholder="email@company.com" type="email"/>
+</div>
+</div>
+<div>
+<label class="block text-xs uppercase tracking-widest text-gray-500 mb-2">Project Type</label>
+<select class="w-full bg-charcoal-dark border border-gray-700 text-gray-300 px-4 py-3 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors">
+<option>Industrial Construction</option>
+<option>Commercial Interior</option>
+<option>Civil Engineering</option>
+<option>Electrical Grid</option>
+</select>
+</div>
+<button class="w-full bg-primary hover:bg-white hover:text-black text-black font-bold uppercase tracking-wider py-4 transition-colors">
+                            Request Consultation
+                        </button>
+</form>
+</div>
+<div class="flex flex-col justify-between border-t md:border-t-0 md:border-l border-white/10 pt-8 md:pt-0 md:pl-12">
+<div>
+<h3 class="text-white font-bold uppercase mb-6">Contact Info</h3>
+<ul class="space-y-6">
+<li class="flex items-start">
+<span class="material-symbols-outlined text-primary mr-4">location_on</span>
+<span class="text-gray-400 text-sm">123 Construction Ave, Business Park,<br/>Mumbai, Maharashtra 400001</span>
+</li>
+<li class="flex items-center">
+<span class="material-symbols-outlined text-primary mr-4">call</span>
+<span class="text-gray-400 text-sm">+91 98765 43210</span>
+</li>
+<li class="flex items-center">
+<span class="material-symbols-outlined text-primary mr-4">mail</span>
+<span class="text-gray-400 text-sm">info@jaysonnbuildtech.com</span>
+</li>
+</ul>
+</div>
+<div class="mt-12">
+<h3 class="text-white font-bold uppercase mb-4">Connect</h3>
+<div class="flex space-x-4">
+<a class="w-10 h-10 border border-gray-600 flex items-center justify-center text-gray-400 hover:text-primary hover:border-primary transition-all" href="#">
+<i class="fab fa-linkedin-in"></i>
+</a>
+<a class="w-10 h-10 border border-gray-600 flex items-center justify-center text-gray-400 hover:text-primary hover:border-primary transition-all" href="#">
+<i class="fab fa-twitter"></i>
+</a>
+<a class="w-10 h-10 border border-gray-600 flex items-center justify-center text-gray-400 hover:text-primary hover:border-primary transition-all" href="#">
+<i class="fab fa-instagram"></i>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-charcoal-dark border-t border-white/10 pt-12 pb-6">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-3">
+<img alt="Jaysonn Buildtech Logo" class="h-8 w-auto object-contain brightness-0 invert opacity-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzZq21uAYwjyPrad8ISCbGJwxzESSn13mi7f_Dm_LO-Hf_lu9neVnQzl1XHGwKWOL-7EtA37qmvTQFcJkq1099ZZSPRtZiJMphLu4OtaEnLrz50a_-MXKwXq029m6TuCXuyr-7yLOJMYZ7Fp6esHUW4mcvEHgrLntwKkZrmCeVXYnY8-xX3qwYfDbJ4DUYoKEqI57KB9sR_62aHYCRfmg4B4OEC0sQR-C7ci_yy7l23KR2pkKRY8f5iRgTQrr8XfNlKMABM8z5tKzs"/>
+<span class="text-gray-600 text-xs font-mono uppercase">Jaysonn Buildtech Pvt Ltd © 2023</span>
+</div>
+<div class="flex space-x-8 text-xs text-gray-600 uppercase tracking-widest">
+<a class="hover:text-primary transition-colors" href="#">Privacy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms</a>
+<a class="hover:text-primary transition-colors" href="#">Sitemap</a>
+</div>
+</div>
+</footer>
+
+</body></html>
